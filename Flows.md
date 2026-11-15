@@ -40,7 +40,7 @@ All BeNext-specific Flow cards are attached to a device. Choose the device first
 | [Is home](Devices/Tag-Reader-500/Flowcards/Conditions/Is-home) | Checks whether the selected person's stored status is home; the card can also test the inverse. |
 | [Is armed](Devices/Tag-Reader-500/Flowcards/Conditions/Is-armed) | Checks the current shared system armed state; the card can also test the inverse. |
 | [Mark as away](Devices/Tag-Reader-500/Flowcards/Actions/Mark-person-as-away) | Sets the selected app person's stored status to away. |
-| [Mark as home](Devices/Tag-Reader-500/Flowcards/Actions/Mark-person-as-home) | Sets the selected app person's stored status to home. |
+| [Mark as home](Devices/Tag-Reader-500/Flowcards/Actions/Mark-person-as-home) (labelled "Mark as homey" in the app) | Sets the selected app person's stored status to home. |
 
 ### [Window/Door Sensor](Devices/Window-Door-Sensor/Flowcards)
 

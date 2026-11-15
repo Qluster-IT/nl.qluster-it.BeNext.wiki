@@ -5,6 +5,8 @@
 **Type:** action
 **Device:** [Tag Reader (500)](../../../Tag-Reader-500)
 
+**Label shown in Homey:** "Mark as homey". This is a wording typo in the app; the action marks the selected person as home.
+
 Sets the selected app person's stored status to home.
 
 ## Behavior
