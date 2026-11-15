@@ -1,4 +1,4 @@
-[Home](../Home) / [Devices](../Devices) / Heating Control
+[Home](Home) / [Devices](Devices) / Heating Control
 
 # Heating Control
 
@@ -72,6 +72,6 @@ The app does not provide additional help text for this setting. Choices: 0 = Dis
 
 ## Related pages
 
-* [All devices](../Devices)
-* [Flow examples](../Flow-Examples)
-* [Troubleshooting](../Troubleshooting)
+* [All devices](Devices)
+* [Flow examples](Flow-Examples)
+* [Troubleshooting](Troubleshooting)

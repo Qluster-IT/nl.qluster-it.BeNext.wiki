@@ -1,9 +1,9 @@
-[Home](../../../../Home) / [Devices](../../../../Devices) / [MoLiTe Sensor](../../../MoLiTe-Sensor) / [Flowcards](../../Flowcards) / [Conditions](../Conditions)
+[Home](Home) / [Devices](Devices) / [MoLiTe Sensor](Devices-MoLiTe-Sensor) / [Flowcards](Devices-MoLiTe-Sensor-Flowcards) / [Conditions](Devices-MoLiTe-Sensor-Flowcards-Conditions)
 
 # The light level is above a value
 
 **Type:** condition
-**Device:** [MoLiTe Sensor](../../../MoLiTe-Sensor)
+**Device:** [MoLiTe Sensor](Devices-MoLiTe-Sensor)
 
 Checks whether the current light percentage is strictly greater than the selected level.
 
@@ -30,6 +30,6 @@ Set level to 50. The condition is true at 60%, false at 50%; select Invert for t
 
 ## Related pages
 
-* [MoLiTe Sensor Flowcards](../../Flowcards)
-* [All MoLiTe Sensor Conditions](../Conditions)
-* [All Flow cards](../../../../Flows)
+* [MoLiTe Sensor Flowcards](Devices-MoLiTe-Sensor-Flowcards)
+* [All MoLiTe Sensor Conditions](Devices-MoLiTe-Sensor-Flowcards-Conditions)
+* [All Flow cards](Flows)

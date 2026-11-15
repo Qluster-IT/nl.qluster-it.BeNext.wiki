@@ -1,9 +1,9 @@
-[Home](../../../../Home) / [Devices](../../../../Devices) / [Tag Reader (500)](../../../Tag-Reader-500) / [Flowcards](../../Flowcards) / [Triggers](../Triggers)
+[Home](Home) / [Devices](Devices) / [Tag Reader (500)](Devices-Tag-Reader-500) / [Flowcards](Devices-Tag-Reader-500-Flowcards) / [Triggers](Devices-Tag-Reader-500-Flowcards-Triggers)
 
 # User is away
 
 **Type:** trigger
-**Device:** [Tag Reader (500)](../../../Tag-Reader-500)
+**Device:** [Tag Reader (500)](Devices-Tag-Reader-500)
 
 Runs when the Tag Reader reports an away event.
 
@@ -33,6 +33,6 @@ Send a notification that includes the Username token when a person leaves.
 
 ## Related pages
 
-* [Tag Reader (500) Flowcards](../../Flowcards)
-* [All Tag Reader (500) Triggers](../Triggers)
-* [All Flow cards](../../../../Flows)
+* [Tag Reader (500) Flowcards](Devices-Tag-Reader-500-Flowcards)
+* [All Tag Reader (500) Triggers](Devices-Tag-Reader-500-Flowcards-Triggers)
+* [All Flow cards](Flows)

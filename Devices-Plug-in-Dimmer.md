@@ -1,4 +1,4 @@
-[Home](../Home) / [Devices](../Devices) / Plug-in Dimmer
+[Home](Home) / [Devices](Devices) / Plug-in Dimmer
 
 # Plug-in Dimmer
 
@@ -64,6 +64,6 @@ State after power disruption. Choices: 0 = Always off; 1 = Restore previous stat
 
 ## Related pages
 
-* [All devices](../Devices)
-* [Flow examples](../Flow-Examples)
-* [Troubleshooting](../Troubleshooting)
+* [All devices](Devices)
+* [Flow examples](Flow-Examples)
+* [Troubleshooting](Troubleshooting)

@@ -1,9 +1,9 @@
-[Home](../../../../Home) / [Devices](../../../../Devices) / [Scene Controller](../../../Scene-Controller) / [Flowcards](../../Flowcards) / [Triggers](../Triggers)
+[Home](Home) / [Devices](Devices) / [Scene Controller](Devices-Scene-Controller) / [Flowcards](Devices-Scene-Controller-Flowcards) / [Triggers](Devices-Scene-Controller-Flowcards-Triggers)
 
 # Any button is pressed
 
 **Type:** trigger
-**Device:** [Scene Controller](../../../Scene-Controller)
+**Device:** [Scene Controller](Devices-Scene-Controller)
 
 Runs on any button and makes the button number and press type available as tokens.
 
@@ -32,6 +32,6 @@ Use the Button and Press tokens in a notification, or pass them to a later Flow 
 
 ## Related pages
 
-* [Scene Controller Flowcards](../../Flowcards)
-* [All Scene Controller Triggers](../Triggers)
-* [All Flow cards](../../../../Flows)
+* [Scene Controller Flowcards](Devices-Scene-Controller-Flowcards)
+* [All Scene Controller Triggers](Devices-Scene-Controller-Flowcards-Triggers)
+* [All Flow cards](Flows)

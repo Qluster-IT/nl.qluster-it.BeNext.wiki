@@ -1,9 +1,9 @@
-[Home](../../../../Home) / [Devices](../../../../Devices) / [MoLiTe Sensor](../../../MoLiTe-Sensor) / [Flowcards](../../Flowcards) / [Triggers](../Triggers)
+[Home](Home) / [Devices](Devices) / [MoLiTe Sensor](Devices-MoLiTe-Sensor) / [Flowcards](Devices-MoLiTe-Sensor-Flowcards) / [Triggers](Devices-MoLiTe-Sensor-Flowcards-Triggers)
 
 # The light level changed
 
 **Type:** trigger
-**Device:** [MoLiTe Sensor](../../../MoLiTe-Sensor)
+**Device:** [MoLiTe Sensor](Devices-MoLiTe-Sensor)
 
 Runs when the sensor reports a different light-level percentage.
 
@@ -31,6 +31,6 @@ Use this card to send a Homey notification with the Light level (%) token whenev
 
 ## Related pages
 
-* [MoLiTe Sensor Flowcards](../../Flowcards)
-* [All MoLiTe Sensor Triggers](../Triggers)
-* [All Flow cards](../../../../Flows)
+* [MoLiTe Sensor Flowcards](Devices-MoLiTe-Sensor-Flowcards)
+* [All MoLiTe Sensor Triggers](Devices-MoLiTe-Sensor-Flowcards-Triggers)
+* [All Flow cards](Flows)

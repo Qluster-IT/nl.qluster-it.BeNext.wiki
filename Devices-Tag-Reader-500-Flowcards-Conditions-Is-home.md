@@ -1,9 +1,9 @@
-[Home](../../../../Home) / [Devices](../../../../Devices) / [Tag Reader (500)](../../../Tag-Reader-500) / [Flowcards](../../Flowcards) / [Conditions](../Conditions)
+[Home](Home) / [Devices](Devices) / [Tag Reader (500)](Devices-Tag-Reader-500) / [Flowcards](Devices-Tag-Reader-500-Flowcards) / [Conditions](Devices-Tag-Reader-500-Flowcards-Conditions)
 
 # Is home
 
 **Type:** condition
-**Device:** [Tag Reader (500)](../../../Tag-Reader-500)
+**Device:** [Tag Reader (500)](Devices-Tag-Reader-500)
 
 Checks whether the selected person's stored status is home; the card can also test the inverse.
 
@@ -30,6 +30,6 @@ After a User is home or User is away trigger, check this condition before choosi
 
 ## Related pages
 
-* [Tag Reader (500) Flowcards](../../Flowcards)
-* [All Tag Reader (500) Conditions](../Conditions)
-* [All Flow cards](../../../../Flows)
+* [Tag Reader (500) Flowcards](Devices-Tag-Reader-500-Flowcards)
+* [All Tag Reader (500) Conditions](Devices-Tag-Reader-500-Flowcards-Conditions)
+* [All Flow cards](Flows)

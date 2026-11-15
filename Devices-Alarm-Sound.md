@@ -1,4 +1,4 @@
-[Home](../Home) / [Devices](../Devices) / Alarm Sound
+[Home](Home) / [Devices](Devices) / Alarm Sound
 
 # Alarm Sound
 
@@ -69,6 +69,6 @@ The index of the sound mode the Alarm Sound will play when it is unable to reach
 
 ## Related pages
 
-* [All devices](../Devices)
-* [Flow examples](../Flow-Examples)
-* [Troubleshooting](../Troubleshooting)
+* [All devices](Devices)
+* [Flow examples](Flow-Examples)
+* [Troubleshooting](Troubleshooting)

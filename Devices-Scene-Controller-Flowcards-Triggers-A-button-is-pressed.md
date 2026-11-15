@@ -1,9 +1,9 @@
-[Home](../../../../Home) / [Devices](../../../../Devices) / [Scene Controller](../../../Scene-Controller) / [Flowcards](../../Flowcards) / [Triggers](../Triggers)
+[Home](Home) / [Devices](Devices) / [Scene Controller](Devices-Scene-Controller) / [Flowcards](Devices-Scene-Controller-Flowcards) / [Triggers](Devices-Scene-Controller-Flowcards-Triggers)
 
 # A button is pressed
 
 **Type:** trigger
-**Device:** [Scene Controller](../../../Scene-Controller)
+**Device:** [Scene Controller](Devices-Scene-Controller)
 
 Runs for one selected button and press type.
 
@@ -31,6 +31,6 @@ Choose button 1 and pressed twice to run an action only for a double press on bu
 
 ## Related pages
 
-* [Scene Controller Flowcards](../../Flowcards)
-* [All Scene Controller Triggers](../Triggers)
-* [All Flow cards](../../../../Flows)
+* [Scene Controller Flowcards](Devices-Scene-Controller-Flowcards)
+* [All Scene Controller Triggers](Devices-Scene-Controller-Flowcards-Triggers)
+* [All Flow cards](Flows)

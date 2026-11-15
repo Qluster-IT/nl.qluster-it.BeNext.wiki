@@ -1,4 +1,4 @@
-[Home](../Home) / [Devices](../Devices) / MoLiTe Sensor
+[Home](Home) / [Devices](Devices) / MoLiTe Sensor
 
 # MoLiTe Sensor
 
@@ -13,7 +13,7 @@ A battery motion sensor with temperature and percentage-based light-level measur
 * [Pairing](#pairing)
 * [Behavior and limitations](#behavior-and-limitations)
 * [Settings](#settings)
-* [Flowcards](MoLiTe-Sensor/Flowcards)
+* [Flowcards](Devices-MoLiTe-Sensor-Flowcards)
 
 ## Capabilities
 
@@ -75,10 +75,10 @@ Added to the measured temperature, for example -3 if the sensor reads 3 °C too 
 
 ## Flowcards
 
-See the [Flowcards overview](MoLiTe-Sensor/Flowcards) for the full Trigger, Condition, and Action inventory.
+See the [Flowcards overview](Devices-MoLiTe-Sensor-Flowcards) for the full Trigger, Condition, and Action inventory.
 
 ## Related pages
 
-* [All devices](../Devices)
-* [Flow examples](../Flow-Examples)
-* [Troubleshooting](../Troubleshooting)
+* [All devices](Devices)
+* [Flow examples](Flow-Examples)
+* [Troubleshooting](Troubleshooting)

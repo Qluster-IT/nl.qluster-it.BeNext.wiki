@@ -1,4 +1,4 @@
-[Home](../Home) / [Devices](../Devices) / Window/Door Sensor
+[Home](Home) / [Devices](Devices) / Window/Door Sensor
 
 # Window/Door Sensor
 
@@ -13,7 +13,7 @@ A battery contact sensor with temperature, tamper, and an external contact for a
 * [Pairing](#pairing)
 * [Behavior and limitations](#behavior-and-limitations)
 * [Settings](#settings)
-* [Flowcards](Window-Door-Sensor/Flowcards)
+* [Flowcards](Devices-Window-Door-Sensor-Flowcards)
 
 ## Capabilities
 
@@ -69,10 +69,10 @@ Seconds the external contact must stay closed before it is reported. Saved the n
 
 ## Flowcards
 
-See the [Flowcards overview](Window-Door-Sensor/Flowcards) for the full Trigger, Condition, and Action inventory.
+See the [Flowcards overview](Devices-Window-Door-Sensor-Flowcards) for the full Trigger, Condition, and Action inventory.
 
 ## Related pages
 
-* [All devices](../Devices)
-* [Flow examples](../Flow-Examples)
-* [Troubleshooting](../Troubleshooting)
+* [All devices](Devices)
+* [Flow examples](Flow-Examples)
+* [Troubleshooting](Troubleshooting)

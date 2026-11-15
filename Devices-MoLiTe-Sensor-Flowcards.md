@@ -1,15 +1,15 @@
-[Home](../../Home) / [Devices](../../Devices) / [MoLiTe Sensor](../MoLiTe-Sensor) / Flowcards
+[Home](Home) / [Devices](Devices) / [MoLiTe Sensor](Devices-MoLiTe-Sensor) / Flowcards
 
 # MoLiTe Sensor Flowcards
 
 These cards are available for this device. Choose a group to see its complete inventory and individual card references.
 
-* [Triggers](Flowcards/Triggers) - 3 cards
+* [Triggers](Devices-MoLiTe-Sensor-Flowcards-Triggers) - 3 cards
 
-* [Conditions](Flowcards/Conditions) - 1 card
+* [Conditions](Devices-MoLiTe-Sensor-Flowcards-Conditions) - 1 card
 
 ## Related pages
 
-* [Device setup and settings](../MoLiTe-Sensor)
-* [All Flow cards](../../Flows)
-* [Flow examples](../../Flow-Examples)
+* [Device setup and settings](Devices-MoLiTe-Sensor)
+* [All Flow cards](Flows)
+* [Flow examples](Flow-Examples)

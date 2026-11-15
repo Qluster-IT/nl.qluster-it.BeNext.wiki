@@ -1,4 +1,4 @@
-[Home](../Home) / [Devices](../Devices) / Tag Reader (500)
+[Home](Home) / [Devices](Devices) / Tag Reader (500)
 
 # Tag Reader (500)
 
@@ -13,7 +13,7 @@ A Z-Wave RFID/code reader with Homey user presence, tag management, and alarm-st
 * [Pairing](#pairing)
 * [Behavior and limitations](#behavior-and-limitations)
 * [Settings](#settings)
-* [Flowcards](Tag-Reader-500/Flowcards)
+* [Flowcards](Devices-Tag-Reader-500-Flowcards)
 
 ## Capabilities
 
@@ -35,7 +35,7 @@ Keep the device near Homey during inclusion. For battery-powered models, use a f
 
 New tags are enrolled only when app-wide tag registration is enabled and the system is not armed. A registered tag must be assigned to a person in app settings. Tag events update that person's home/away status; an away event arms the shared system state, and a home event disarms it. The app event log keeps the latest 50 entries. The source also declares a gateway-event capability, but its driver comments say gateway confirmation is not implemented.
 
-The app settings page stores tag records and people; it does not display raw RFID values. Registration starts disabled until you enable it, and unknown tags are rejected while the system is armed. See [App settings](../App-Settings#manage-people-and-tags).
+The app settings page stores tag records and people; it does not display raw RFID values. Registration starts disabled until you enable it, and unknown tags are rejected while the system is armed. See [App settings](App-Settings#manage-people-and-tags).
 
 ## Settings
 
@@ -85,10 +85,10 @@ For **Feedback time**, the source describes 0 as off, 1-244 seconds, and 255 as 
 
 ## Flowcards
 
-See the [Flowcards overview](Tag-Reader-500/Flowcards) for the full Trigger, Condition, and Action inventory.
+See the [Flowcards overview](Devices-Tag-Reader-500-Flowcards) for the full Trigger, Condition, and Action inventory.
 
 ## Related pages
 
-* [All devices](../Devices)
-* [Flow examples](../Flow-Examples)
-* [Troubleshooting](../Troubleshooting)
+* [All devices](Devices)
+* [Flow examples](Flow-Examples)
+* [Troubleshooting](Troubleshooting)

@@ -1,9 +1,9 @@
-[Home](../../../../Home) / [Devices](../../../../Devices) / [Tag Reader (500)](../../../Tag-Reader-500) / [Flowcards](../../Flowcards) / [Triggers](../Triggers)
+[Home](Home) / [Devices](Devices) / [Tag Reader (500)](Devices-Tag-Reader-500) / [Flowcards](Devices-Tag-Reader-500-Flowcards) / [Triggers](Devices-Tag-Reader-500-Flowcards-Triggers)
 
 # System disarmed
 
 **Type:** trigger
-**Device:** [Tag Reader (500)](../../../Tag-Reader-500)
+**Device:** [Tag Reader (500)](Devices-Tag-Reader-500)
 
 Runs when a home event changes the shared Tag Reader system state from armed to disarmed.
 
@@ -34,6 +34,6 @@ Use it to notify the household once when the system changes to disarmed.
 
 ## Related pages
 
-* [Tag Reader (500) Flowcards](../../Flowcards)
-* [All Tag Reader (500) Triggers](../Triggers)
-* [All Flow cards](../../../../Flows)
+* [Tag Reader (500) Flowcards](Devices-Tag-Reader-500-Flowcards)
+* [All Tag Reader (500) Triggers](Devices-Tag-Reader-500-Flowcards-Triggers)
+* [All Flow cards](Flows)

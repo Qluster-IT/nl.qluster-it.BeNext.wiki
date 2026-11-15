@@ -1,9 +1,9 @@
-[Home](../../../../Home) / [Devices](../../../../Devices) / [Window/Door Sensor](../../../Window-Door-Sensor) / [Flowcards](../../Flowcards) / [Triggers](../Triggers)
+[Home](Home) / [Devices](Devices) / [Window/Door Sensor](Devices-Window-Door-Sensor) / [Flowcards](Devices-Window-Door-Sensor-Flowcards) / [Triggers](Devices-Window-Door-Sensor-Flowcards-Triggers)
 
 # Doorbell is released
 
 **Type:** trigger
-**Device:** [Window/Door Sensor](../../../Window-Door-Sensor)
+**Device:** [Window/Door Sensor](Devices-Window-Door-Sensor)
 
 Runs when the configured external contact is released.
 
@@ -29,6 +29,6 @@ Use it for a second action after someone releases the external doorbell contact.
 
 ## Related pages
 
-* [Window/Door Sensor Flowcards](../../Flowcards)
-* [All Window/Door Sensor Triggers](../Triggers)
-* [All Flow cards](../../../../Flows)
+* [Window/Door Sensor Flowcards](Devices-Window-Door-Sensor-Flowcards)
+* [All Window/Door Sensor Triggers](Devices-Window-Door-Sensor-Flowcards-Triggers)
+* [All Flow cards](Flows)

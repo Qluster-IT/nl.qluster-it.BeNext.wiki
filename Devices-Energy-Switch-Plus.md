@@ -1,4 +1,4 @@
-[Home](../Home) / [Devices](../Devices) / Energy Switch+
+[Home](Home) / [Devices](Devices) / Energy Switch+
 
 # Energy Switch+
 
@@ -98,6 +98,6 @@ State after power disruption. Choices: 0 = Always off; 1 = Restore previous stat
 
 ## Related pages
 
-* [All devices](../Devices)
-* [Flow examples](../Flow-Examples)
-* [Troubleshooting](../Troubleshooting)
+* [All devices](Devices)
+* [Flow examples](Flow-Examples)
+* [Troubleshooting](Troubleshooting)

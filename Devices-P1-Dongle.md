@@ -1,4 +1,4 @@
-[Home](../Home) / [Devices](../Devices) / P1 Dongle
+[Home](Home) / [Devices](Devices) / P1 Dongle
 
 # P1 Dongle
 
@@ -82,6 +82,6 @@ All three polling settings default to 36,000 seconds (10 hours). Their source he
 
 ## Related pages
 
-* [All devices](../Devices)
-* [Flow examples](../Flow-Examples)
-* [Troubleshooting](../Troubleshooting)
+* [All devices](Devices)
+* [Flow examples](Flow-Examples)
+* [Troubleshooting](Troubleshooting)

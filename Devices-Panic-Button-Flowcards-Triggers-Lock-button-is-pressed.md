@@ -1,9 +1,9 @@
-[Home](../../../../Home) / [Devices](../../../../Devices) / [Panic Button](../../../Panic-Button) / [Flowcards](../../Flowcards) / [Triggers](../Triggers)
+[Home](Home) / [Devices](Devices) / [Panic Button](Devices-Panic-Button) / [Flowcards](Devices-Panic-Button-Flowcards) / [Triggers](Devices-Panic-Button-Flowcards-Triggers)
 
 # Lock button is pressed
 
 **Type:** trigger
-**Device:** [Panic Button](../../../Panic-Button)
+**Device:** [Panic Button](Devices-Panic-Button)
 
 Runs when the Lock button report is received.
 
@@ -29,6 +29,6 @@ Use it to start a Homey Flow that arms a separate security system.
 
 ## Related pages
 
-* [Panic Button Flowcards](../../Flowcards)
-* [All Panic Button Triggers](../Triggers)
-* [All Flow cards](../../../../Flows)
+* [Panic Button Flowcards](Devices-Panic-Button-Flowcards)
+* [All Panic Button Triggers](Devices-Panic-Button-Flowcards-Triggers)
+* [All Flow cards](Flows)

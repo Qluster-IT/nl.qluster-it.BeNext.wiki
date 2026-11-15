@@ -1,9 +1,9 @@
-[Home](../../../../Home) / [Devices](../../../../Devices) / [Tag Reader (500)](../../../Tag-Reader-500) / [Flowcards](../../Flowcards) / [Conditions](../Conditions)
+[Home](Home) / [Devices](Devices) / [Tag Reader (500)](Devices-Tag-Reader-500) / [Flowcards](Devices-Tag-Reader-500-Flowcards) / [Conditions](Devices-Tag-Reader-500-Flowcards-Conditions)
 
 # Is armed
 
 **Type:** condition
-**Device:** [Tag Reader (500)](../../../Tag-Reader-500)
+**Device:** [Tag Reader (500)](Devices-Tag-Reader-500)
 
 Checks the current shared system armed state; the card can also test the inverse.
 
@@ -29,6 +29,6 @@ Add this condition before a security-related action to check whether the current
 
 ## Related pages
 
-* [Tag Reader (500) Flowcards](../../Flowcards)
-* [All Tag Reader (500) Conditions](../Conditions)
-* [All Flow cards](../../../../Flows)
+* [Tag Reader (500) Flowcards](Devices-Tag-Reader-500-Flowcards)
+* [All Tag Reader (500) Conditions](Devices-Tag-Reader-500-Flowcards-Conditions)
+* [All Flow cards](Flows)

@@ -36,7 +36,7 @@ A registered tag is not automatically associated with a person. See [App setting
 
 ## MoLiTe light Flow does not run
 
-The light-level cards use percentage readings in 10% steps, not lux. They run when the device reports a changed reading; threshold cards need a previous reading and a crossing of the selected boundary. Wake the sensor and wait for its next report, then check the current light-level capability. See [MoLiTe Sensor](Devices/MoLiTe-Sensor).
+The light-level cards use percentage readings in 10% steps, not lux. They run when the device reports a changed reading; threshold cards need a previous reading and a crossing of the selected boundary. Wake the sensor and wait for its next report, then check the current light-level capability. See [MoLiTe Sensor](Devices-MoLiTe-Sensor).
 
 ## P1 Dongle has no readings
 
@@ -45,7 +45,7 @@ The light-level cards use percentage readings in 10% steps, not lux. They run wh
 3. Check each channel's poll interval; 0 disables polling. The current setting value defaults to 36,000 seconds (10 hours), even though its hint text incorrectly says 3,600 seconds.
 4. Check whether the meter is sending data and the dongle is reachable in Homey's Z-Wave tools.
 
-A [2021 community discussion](https://community.homey.app/t/benext-p1-dongle/41339) reports that one user's no-data problem stopped after a BeNext firmware update. That is a historical user report, not a guaranteed fix; verify the dongle firmware with the manufacturer. The current P1 driver exposes import readings and gas, not separate solar-export readings. See [P1 Dongle](Devices/P1-Dongle).
+A [2021 community discussion](https://community.homey.app/t/benext-p1-dongle/41339) reports that one user's no-data problem stopped after a BeNext firmware update. That is a historical user report, not a guaranteed fix; verify the dongle firmware with the manufacturer. The current P1 driver exposes import readings and gas, not separate solar-export readings. See [P1 Dongle](Devices-P1-Dongle).
 
 ## Heating Control does not update
 

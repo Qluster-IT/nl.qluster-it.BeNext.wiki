@@ -1,9 +1,9 @@
-[Home](../../../../Home) / [Devices](../../../../Devices) / [Tag Reader (500)](../../../Tag-Reader-500) / [Flowcards](../../Flowcards) / [Actions](../Actions)
+[Home](Home) / [Devices](Devices) / [Tag Reader (500)](Devices-Tag-Reader-500) / [Flowcards](Devices-Tag-Reader-500-Flowcards) / [Actions](Devices-Tag-Reader-500-Flowcards-Actions)
 
 # Mark as away
 
 **Type:** action
-**Device:** [Tag Reader (500)](../../../Tag-Reader-500)
+**Device:** [Tag Reader (500)](Devices-Tag-Reader-500)
 
 Sets the selected app person's stored status to away.
 
@@ -30,6 +30,6 @@ Run it when another presence source reports that a configured person has left.
 
 ## Related pages
 
-* [Tag Reader (500) Flowcards](../../Flowcards)
-* [All Tag Reader (500) Actions](../Actions)
-* [All Flow cards](../../../../Flows)
+* [Tag Reader (500) Flowcards](Devices-Tag-Reader-500-Flowcards)
+* [All Tag Reader (500) Actions](Devices-Tag-Reader-500-Flowcards-Actions)
+* [All Flow cards](Flows)

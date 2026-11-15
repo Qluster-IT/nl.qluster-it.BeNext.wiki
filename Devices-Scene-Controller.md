@@ -1,4 +1,4 @@
-[Home](../Home) / [Devices](../Devices) / Scene Controller
+[Home](Home) / [Devices](Devices) / Scene Controller
 
 # Scene Controller
 
@@ -13,7 +13,7 @@ A seven-button battery remote that reports single and double presses.
 * [Pairing](#pairing)
 * [Behavior and limitations](#behavior-and-limitations)
 * [Settings](#settings)
-* [Flowcards](Scene-Controller/Flowcards)
+* [Flowcards](Devices-Scene-Controller-Flowcards)
 
 ## Capabilities
 
@@ -49,10 +49,10 @@ Time (in 10 ms) to press a button a second time for a double press. Saved the ne
 
 ## Flowcards
 
-See the [Flowcards overview](Scene-Controller/Flowcards) for the full Trigger, Condition, and Action inventory.
+See the [Flowcards overview](Devices-Scene-Controller-Flowcards) for the full Trigger, Condition, and Action inventory.
 
 ## Related pages
 
-* [All devices](../Devices)
-* [Flow examples](../Flow-Examples)
-* [Troubleshooting](../Troubleshooting)
+* [All devices](Devices)
+* [Flow examples](Flow-Examples)
+* [Troubleshooting](Troubleshooting)

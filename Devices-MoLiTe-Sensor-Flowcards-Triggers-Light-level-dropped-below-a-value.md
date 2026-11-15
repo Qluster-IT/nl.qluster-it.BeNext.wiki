@@ -1,9 +1,9 @@
-[Home](../../../../Home) / [Devices](../../../../Devices) / [MoLiTe Sensor](../../../MoLiTe-Sensor) / [Flowcards](../../Flowcards) / [Triggers](../Triggers)
+[Home](Home) / [Devices](Devices) / [MoLiTe Sensor](Devices-MoLiTe-Sensor) / [Flowcards](Devices-MoLiTe-Sensor-Flowcards) / [Triggers](Devices-MoLiTe-Sensor-Flowcards-Triggers)
 
 # The light level dropped below a value
 
 **Type:** trigger
-**Device:** [MoLiTe Sensor](../../../MoLiTe-Sensor)
+**Device:** [MoLiTe Sensor](Devices-MoLiTe-Sensor)
 
 Runs when a new light reading crosses from at or above the selected percentage to below it.
 
@@ -32,6 +32,6 @@ Set level to 30. A change from 30% to 20% runs the card; a reading of exactly 30
 
 ## Related pages
 
-* [MoLiTe Sensor Flowcards](../../Flowcards)
-* [All MoLiTe Sensor Triggers](../Triggers)
-* [All Flow cards](../../../../Flows)
+* [MoLiTe Sensor Flowcards](Devices-MoLiTe-Sensor-Flowcards)
+* [All MoLiTe Sensor Triggers](Devices-MoLiTe-Sensor-Flowcards-Triggers)
+* [All Flow cards](Flows)

@@ -1,4 +1,4 @@
-[Home](../Home) / [Devices](../Devices) / Panic Button
+[Home](Home) / [Devices](Devices) / Panic Button
 
 # Panic Button
 
@@ -13,7 +13,7 @@ A battery remote with SOS, lock, and unlock buttons that trigger Homey Flows.
 * [Pairing](#pairing)
 * [Behavior and limitations](#behavior-and-limitations)
 * [Settings](#settings)
-* [Flowcards](Panic-Button/Flowcards)
+* [Flowcards](Devices-Panic-Button-Flowcards)
 
 ## Capabilities
 
@@ -57,10 +57,10 @@ How long (in 10 ms) the LED stays on after the message is sent. Allowed range: 0
 
 ## Flowcards
 
-See the [Flowcards overview](Panic-Button/Flowcards) for the full Trigger, Condition, and Action inventory.
+See the [Flowcards overview](Devices-Panic-Button-Flowcards) for the full Trigger, Condition, and Action inventory.
 
 ## Related pages
 
-* [All devices](../Devices)
-* [Flow examples](../Flow-Examples)
-* [Troubleshooting](../Troubleshooting)
+* [All devices](Devices)
+* [Flow examples](Flow-Examples)
+* [Troubleshooting](Troubleshooting)
